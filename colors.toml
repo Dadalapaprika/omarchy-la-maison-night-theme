@@ -1,0 +1,35 @@
+mode = "dark"
+
+accent = "#f6a33a"
+selection = "#2a324b"
+muted = "#8796cc"
+
+background = "#1b1b1f"
+dark_background = "#151518"
+darker_background = "#0f0f12"
+lighter_background = "#2a324b"
+
+foreground = "#e9e2d4"
+dark_foreground = "#d09b4d"
+light_foreground = "#f5f0e6"
+bright_foreground = "#fbf8f2"
+
+red = "#f0566a"
+yellow = "#eeb41b"
+orange = "#f87e37"
+green = "#35c06b"
+cyan = "#4fc1c1"
+blue = "#6ba3f5"
+magenta = "#b877d9"
+brown = "#b39766"
+
+bright_red = "#ff7b8c"
+bright_yellow = "#fade2a"
+bright_green = "#8fd684"
+bright_cyan = "#7fd6d6"
+bright_blue = "#8fbaff"
+bright_magenta = "#bf8afe"
+
+# Window borders: lamp orange on the window in use, a faint ink line on the rest.
+hyprland_active_border = "rgba(f6a33aff)"
+hyprland_inactive_border = "rgba(e9e2d444)"
