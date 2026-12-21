@@ -70,6 +70,7 @@ return {
         set({ "@variable.builtin", "@lsp.typemod.variable.defaultLibrary" }, { fg = R.keyword, italic = true })
         set({ "@markup.link", "@markup.link.url" }, { fg = R.call, underline = true })
         set({ "@markup.raw", "@markup.raw.block" }, { fg = R.string })
+        set({ "@constructor.lua" }, { fg = R.faded })
       end,
     },
   },
